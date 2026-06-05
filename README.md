@@ -78,9 +78,7 @@ This backup was created manually. For automated backups, consider:
 
 ## 📞 Support
 
-For questions about these workflows, contact:
-- **Email:** Clarinet516@gmail.com
-- **Twitter:** @Oxide2615
+
 
 ---
 
